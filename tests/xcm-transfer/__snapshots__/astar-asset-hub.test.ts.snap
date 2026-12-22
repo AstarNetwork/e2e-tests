@@ -4,92 +4,94 @@ exports[`Astar & AssetHub > 001: AssetHub transfer USDT to Astar > 001: statemin
 [
   {
     "data": [
-      "ConcatenatedVersionedXcm",
-      {
-        "v5": [
-          {
-            "reserveAssetDeposited": [
-              {
-                "fun": {
-                  "fungible": 10000000,
-                },
-                "id": {
-                  "interior": {
-                    "x3": [
-                      {
-                        "parachain": 1000,
-                      },
-                      {
-                        "palletInstance": 50,
-                      },
-                      {
-                        "generalIndex": 1984,
-                      },
-                    ],
+      "ConcatenatedOpaqueVersionedXcm",
+      [
+        {
+          "v5": [
+            {
+              "reserveAssetDeposited": [
+                {
+                  "fun": {
+                    "fungible": 10000000,
                   },
-                  "parents": 1,
-                },
-              },
-            ],
-          },
-          {
-            "clearOrigin": null,
-          },
-          {
-            "buyExecution": {
-              "fees": {
-                "fun": {
-                  "fungible": 10000000,
-                },
-                "id": {
-                  "interior": {
-                    "x3": [
-                      {
-                        "parachain": 1000,
-                      },
-                      {
-                        "palletInstance": 50,
-                      },
-                      {
-                        "generalIndex": 1984,
-                      },
-                    ],
-                  },
-                  "parents": 1,
-                },
-              },
-              "weightLimit": {
-                "unlimited": null,
-              },
-            },
-          },
-          {
-            "depositAsset": {
-              "assets": {
-                "wild": {
-                  "allCounted": 1,
-                },
-              },
-              "beneficiary": {
-                "interior": {
-                  "x1": [
-                    {
-                      "accountId32": {
-                        "id": "0xd17c2d7823ebf260fd138f2d7e27d114c0145d968b5ff5006125f2414fadae69",
-                        "network": null,
-                      },
+                  "id": {
+                    "interior": {
+                      "x3": [
+                        {
+                          "parachain": 1000,
+                        },
+                        {
+                          "palletInstance": 50,
+                        },
+                        {
+                          "generalIndex": 1984,
+                        },
+                      ],
                     },
-                  ],
+                    "parents": 1,
+                  },
                 },
-                "parents": 0,
+              ],
+            },
+            {
+              "clearOrigin": null,
+            },
+            {
+              "buyExecution": {
+                "fees": {
+                  "fun": {
+                    "fungible": 10000000,
+                  },
+                  "id": {
+                    "interior": {
+                      "x3": [
+                        {
+                          "parachain": 1000,
+                        },
+                        {
+                          "palletInstance": 50,
+                        },
+                        {
+                          "generalIndex": 1984,
+                        },
+                      ],
+                    },
+                    "parents": 1,
+                  },
+                },
+                "weightLimit": {
+                  "unlimited": null,
+                },
               },
             },
-          },
-          {
-            "setTopic": "(redacted)",
-          },
-        ],
-      },
+            {
+              "depositAsset": {
+                "assets": {
+                  "wild": {
+                    "allCounted": 1,
+                  },
+                },
+                "beneficiary": {
+                  "interior": {
+                    "x1": [
+                      {
+                        "accountId32": {
+                          "id": "0xd17c2d7823ebf260fd138f2d7e27d114c0145d968b5ff5006125f2414fadae69",
+                          "network": null,
+                        },
+                      },
+                    ],
+                  },
+                  "parents": 0,
+                },
+              },
+            },
+            {
+              "setTopic": "(redacted)",
+            },
+          ],
+        },
+      ],
     ],
     "recipient": 2006,
   },
@@ -106,8 +108,8 @@ exports[`Astar & AssetHub > 001: AssetHub transfer USDT to Astar > 002: astar ev
       },
       "success": true,
       "weightUsed": {
-        "proofSize": "(rounded 9300)",
-        "refTime": "(rounded 890000000)",
+        "proofSize": "(rounded 13000)",
+        "refTime": "(rounded 1100000000)",
       },
     },
     "method": "Processed",
@@ -120,17 +122,17 @@ exports[`Astar & AssetHub > 002: Astar transfer USDT to AssetHub > 001: astar um
 [
   {
     "data": [
-      "ConcatenatedVersionedXcm",
-      {
-        "v3": [
-          {
-            "withdrawAsset": [
-              {
-                "fun": {
-                  "fungible": 10000000,
-                },
-                "id": {
-                  "concrete": {
+      "ConcatenatedOpaqueVersionedXcm",
+      [
+        {
+          "v5": [
+            {
+              "withdrawAsset": [
+                {
+                  "fun": {
+                    "fungible": 10000000,
+                  },
+                  "id": {
                     "interior": {
                       "x2": [
                         {
@@ -144,20 +146,18 @@ exports[`Astar & AssetHub > 002: Astar transfer USDT to AssetHub > 001: astar um
                     "parents": 0,
                   },
                 },
-              },
-            ],
-          },
-          {
-            "clearOrigin": null,
-          },
-          {
-            "buyExecution": {
-              "fees": {
-                "fun": {
-                  "fungible": 10000000,
-                },
-                "id": {
-                  "concrete": {
+              ],
+            },
+            {
+              "clearOrigin": null,
+            },
+            {
+              "buyExecution": {
+                "fees": {
+                  "fun": {
+                    "fungible": 10000000,
+                  },
+                  "id": {
                     "interior": {
                       "x2": [
                         {
@@ -171,37 +171,39 @@ exports[`Astar & AssetHub > 002: Astar transfer USDT to AssetHub > 001: astar um
                     "parents": 0,
                   },
                 },
-              },
-              "weightLimit": {
-                "unlimited": null,
-              },
-            },
-          },
-          {
-            "depositAsset": {
-              "assets": {
-                "wild": {
-                  "allCounted": 1,
+                "weightLimit": {
+                  "unlimited": null,
                 },
               },
-              "beneficiary": {
-                "interior": {
-                  "x1": {
-                    "accountId32": {
-                      "id": "0xd17c2d7823ebf260fd138f2d7e27d114c0145d968b5ff5006125f2414fadae69",
-                      "network": null,
-                    },
+            },
+            {
+              "depositAsset": {
+                "assets": {
+                  "wild": {
+                    "allCounted": 1,
                   },
                 },
-                "parents": 0,
+                "beneficiary": {
+                  "interior": {
+                    "x1": [
+                      {
+                        "accountId32": {
+                          "id": "0xd17c2d7823ebf260fd138f2d7e27d114c0145d968b5ff5006125f2414fadae69",
+                          "network": null,
+                        },
+                      },
+                    ],
+                  },
+                  "parents": 0,
+                },
               },
             },
-          },
-          {
-            "setTopic": "(redacted)",
-          },
-        ],
-      },
+            {
+              "setTopic": "(redacted)",
+            },
+          ],
+        },
+      ],
     ],
     "recipient": 1000,
   },
@@ -219,7 +221,7 @@ exports[`Astar & AssetHub > 002: Astar transfer USDT to AssetHub > 002: statemin
       "success": true,
       "weightUsed": {
         "proofSize": "(rounded 11000)",
-        "refTime": "(rounded 670000000)",
+        "refTime": "(rounded 700000000)",
       },
     },
     "method": "Processed",
@@ -239,7 +241,7 @@ exports[`Astar & AssetHub > 003: Transfer DOT from AssetHub (statemint) to Astar
       "success": true,
       "weightUsed": {
         "proofSize": "(rounded 340000)",
-        "refTime": "(rounded 29000000000)",
+        "refTime": "(rounded 30000000000)",
       },
     },
     "method": "Processed",
@@ -252,72 +254,74 @@ exports[`Astar & AssetHub > 003: Transfer DOT from AssetHub (statemint) to Astar
 [
   {
     "data": [
-      "ConcatenatedVersionedXcm",
-      {
-        "v5": [
-          {
-            "reserveAssetDeposited": [
-              {
-                "fun": {
-                  "fungible": 1000000000000,
-                },
-                "id": {
-                  "interior": {
-                    "here": null,
+      "ConcatenatedOpaqueVersionedXcm",
+      [
+        {
+          "v5": [
+            {
+              "reserveAssetDeposited": [
+                {
+                  "fun": {
+                    "fungible": 1000000000000,
                   },
-                  "parents": 1,
-                },
-              },
-            ],
-          },
-          {
-            "clearOrigin": null,
-          },
-          {
-            "buyExecution": {
-              "fees": {
-                "fun": {
-                  "fungible": 1000000000000,
-                },
-                "id": {
-                  "interior": {
-                    "here": null,
-                  },
-                  "parents": 1,
-                },
-              },
-              "weightLimit": {
-                "unlimited": null,
-              },
-            },
-          },
-          {
-            "depositAsset": {
-              "assets": {
-                "wild": {
-                  "all": null,
-                },
-              },
-              "beneficiary": {
-                "interior": {
-                  "x1": [
-                    {
-                      "accountId32": {
-                        "id": "0xd17c2d7823ebf260fd138f2d7e27d114c0145d968b5ff5006125f2414fadae69",
-                        "network": null,
-                      },
+                  "id": {
+                    "interior": {
+                      "here": null,
                     },
-                  ],
+                    "parents": 1,
+                  },
                 },
-                "parents": 0,
+              ],
+            },
+            {
+              "clearOrigin": null,
+            },
+            {
+              "buyExecution": {
+                "fees": {
+                  "fun": {
+                    "fungible": 1000000000000,
+                  },
+                  "id": {
+                    "interior": {
+                      "here": null,
+                    },
+                    "parents": 1,
+                  },
+                },
+                "weightLimit": {
+                  "unlimited": null,
+                },
               },
             },
-          },
-          {
-            "setTopic": "(redacted)",
-          },
-        ],
-      },
+            {
+              "depositAsset": {
+                "assets": {
+                  "wild": {
+                    "all": null,
+                  },
+                },
+                "beneficiary": {
+                  "interior": {
+                    "x1": [
+                      {
+                        "accountId32": {
+                          "id": "0xd17c2d7823ebf260fd138f2d7e27d114c0145d968b5ff5006125f2414fadae69",
+                          "network": null,
+                        },
+                      },
+                    ],
+                  },
+                  "parents": 0,
+                },
+              },
+            },
+            {
+              "setTopic": "(redacted)",
+            },
+          ],
+        },
+      ],
     ],
     "recipient": 2006,
   },
